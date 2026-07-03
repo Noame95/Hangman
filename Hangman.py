@@ -144,7 +144,7 @@ def choose_word(file_path, index):
 def main():
     print("\nEnter index: ")
     i = int(input())
-    secret_tup = choose_word(r"C:/Users/noame/Desktop/School/Hadarim/Python/Projects/Hangman words.txt", i)
+    secret_tup = choose_word(r"Hangman words.txt", i)
     secret = secret_tup[1]
 
     print("\n\nLets start!\n\n")
